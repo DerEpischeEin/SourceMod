@@ -20,7 +20,7 @@ namespace SourceMod.Content.Items
 			Item.knockBack = 1.5f;
 			Item.value = 10000;
             Item.rare = ItemRarityID.Lime;
-			Item.shoot = ModContent.ProjectileType<Projectiles.SourceBullet>(); 
+			Item.shoot = ModContent.ProjectileType<Projectiles.SourceBulletProjectile>(); 
 			Item.shootSpeed = 2.5f * 6; 
 			Item.ammo = AmmoID.Bullet; 
 		}

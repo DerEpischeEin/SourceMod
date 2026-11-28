@@ -6,7 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace SourceMod.Content.Weapons
+namespace SourceMod.Content.Items.Weapons
 {
     public class SourceRifle : ModItem
     {
@@ -25,15 +25,15 @@ namespace SourceMod.Content.Weapons
             Item.damage = 30;
             Item.knockBack = 2f;
             Item.noMelee = true;
-            Item.shoot = ModContent.ProjectileType("SourceBullet");
+            Item.shoot = ModContent.ProjectileType<SourceBulletProjectile>();
             Item.shootSpeed = 7f;
-            Item.useAmmo = Mod.Find<ModItem>("SourceBullet").Type;
+            Item.useAmmo = AmmoID.Bullet;
         }
         public override void AddRecipes()
         {
-            Recipe recipe = new Recipe(Mod);
+            Recipe recipe = CreateRecipe();
             recipe.AddIngredient(ItemID.ChlorophyteBar, 200);
-            recipe.AddIngredient(ItemID.SourceBar, 30);
+            recipe.AddIngredient(ModContent.ItemType<SourceBar>(), 45);
             recipe.AddTile(TileID.AdamantiteForge);
             recipe.Register();
         }

@@ -11,7 +11,7 @@ using SourceMod.Content.Effects;
 
 namespace SourceMod.Content.Projectiles
 {
-    public class SourceBullet : ModProjectile
+    public class SourceBulletProjectile : ModProjectile
     {
         public override void SetDefaults()
         {

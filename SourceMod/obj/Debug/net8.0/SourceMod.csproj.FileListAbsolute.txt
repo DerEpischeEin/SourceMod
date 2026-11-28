@@ -1,0 +1,5 @@
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.csproj.AssemblyReference.cache
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.AssemblyInfoInputs.cache
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.AssemblyInfo.cs
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.csproj.CoreCompileInputs.cache
