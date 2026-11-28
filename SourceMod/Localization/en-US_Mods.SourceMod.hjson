@@ -64,11 +64,22 @@ Items: {
 		DisplayName: Source Rifle
 		Tooltip: ""
 	}
+
+	SourceBossBag: {
+		DisplayName: Source Boss Bag
+		Tooltip: ""
+	}
+
+	SourceBossSummon: {
+		DisplayName: Source Boss Summon
+		Tooltip: ""
+	}
 }
 
 Projectiles: {
 	sourceSlash.DisplayName: source Slash
 	SourceBullet.DisplayName: Source Bullet
+	SourceBulletProjectile.DisplayName: Source Bullet Projectile
 }
 
 Buffs: {
@@ -77,3 +88,5 @@ Buffs: {
 		Description: Mods.SourceMod.Buffs.CorruptionEffect.Description
 	}
 }
+
+NPCs.SourceBoss.DisplayName: Source Boss

@@ -21,7 +21,7 @@ namespace SourceMod.Content.Items.Consumables
             Item.width = 24;
             Item.height = 24;
 
-            Item.maxStack = Item.CommonMaxStack;
+            Item.maxStack = 1;
             Item.consumable = true;
 
             Item.rare = ItemRarityID.Purple;

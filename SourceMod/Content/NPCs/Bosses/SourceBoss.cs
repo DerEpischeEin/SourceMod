@@ -1,5 +1,6 @@
 ﻿using SourceMod.Common.Systems;
 using SourceMod.Content.Items;
+using SourceMod.Content.Items.Consumables;
 using Terraria;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
@@ -52,6 +53,7 @@ namespace SourceMod.Content.NPCs.Bosses
 
 
             NPC.aiStyle = NPCAIStyleID.DemonEye;
+            
 
 
         }
@@ -64,6 +66,7 @@ namespace SourceMod.Content.NPCs.Bosses
         public override void ModifyNPCLoot(NPCLoot npcLoot)
         {
             npcLoot.Add(ItemDropRule.Common(ModContent.ItemType<SourceBar>(), 1 , 2, 5));
+            npcLoot.Add(ItemDropRule.BossBag(ModContent.ItemType<SourceBossBag>()));
         }
         public override void OnKill()
         {
