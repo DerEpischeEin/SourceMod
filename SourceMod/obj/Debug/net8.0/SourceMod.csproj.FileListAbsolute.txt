@@ -3,3 +3,10 @@ C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\
 C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.AssemblyInfoInputs.cache
 C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.AssemblyInfo.cs
 C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.csproj.CoreCompileInputs.cache
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\bin\Debug\net8.0\SourceMod.deps.json
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\bin\Debug\net8.0\SourceMod.dll
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\bin\Debug\net8.0\SourceMod.pdb
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.dll
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\refint\SourceMod.dll
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\SourceMod.pdb
+C:\Users\Joshua Pack\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\SourceMod\obj\Debug\net8.0\ref\SourceMod.dll

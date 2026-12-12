@@ -9,39 +9,39 @@ namespace SourceMod.Content.Projectiles
 {     
     public class sourceSlash : ModProjectile
     {
-        public static readonly SoundStyle errSlash = new("SourceMod/Sounds/errSound") { PitchVariance = 0.3f };
+        public static readonly SoundStyle errSlash = new("SourceMod/Content/Sounds/errSound") { PitchVariance = 0.3f };
 
         public override void AI()
         {
+            Projectile.ai[0]++;
             Projectile.rotation = Projectile.velocity.ToRotation();
+            if (Projectile.ai[0] == 60f)
+            {
+                Projectile.Kill();
+            }
         }
-
-        public override bool? Colliding(Rectangle projHitbox, Rectangle targetHitbox)
+        public override bool OnTileCollide(Vector2 oldVelocity)
         {
-            Vector2 direction = new Vector2((float)Math.Cos(Projectile.rotation), (float)Math.Sin(Projectile.rotation));
-            Vector2 start = Projectile.Center - direction * (Projectile.height / 2f);
-            Vector2 end = Projectile.Center + direction * (Projectile.height / 2f);
-
-            Vector2 targetCenter = new Vector2(targetHitbox.X + targetHitbox.Width / 2f, targetHitbox.Y + targetHitbox.Height / 2f);
-
-            Vector2 segment = end - start;
-            float t = MathHelper.Clamp(Vector2.Dot(targetCenter - start, segment) / segment.LengthSquared(), 0f, 1f);
-            Vector2 closestPoint = start + segment * t;
-
-            float hitReach = (Projectile.width / 2f) + (Math.Max(targetHitbox.Width, targetHitbox.Height) / 2f);
-            return Vector2.Distance(closestPoint, targetCenter) < hitReach;
+            bool kill = false;
+            int tiles = 0;
+            tiles++;
+            if (tiles >= 10)
+            {
+                kill = true;
+            }
+            return kill;
         }
 
         public override void SetDefaults()
         {
             Projectile.width = 18;
             Projectile.height = 64;
-            Projectile.aiStyle = 0;
+            Projectile.aiStyle = -1;
             Projectile.friendly = true;
             Projectile.DamageType = DamageClass.Melee;
             Projectile.timeLeft = 600;
-            AIType = ProjectileID.Bullet;
-        }
+            Projectile.penetrate = -1;
+        } 
         
         public override void OnKill(int timeLeft)
         {
