@@ -9,6 +9,7 @@ namespace SourceMod.Content.Projectiles
 {     
     public class sourceSlash : ModProjectile
     {
+        private int tiles = 0;
         public static readonly SoundStyle errSlash = new("SourceMod/Content/Sounds/errSound") { PitchVariance = 0.3f };
 
         public override void AI()
@@ -23,18 +24,19 @@ namespace SourceMod.Content.Projectiles
         public override bool OnTileCollide(Vector2 oldVelocity)
         {
             bool kill = false;
-            int tiles = 0;
             tiles++;
             if (tiles >= 10)
             {
                 kill = true;
             }
+            Projectile.velocity.Y = oldVelocity.Y;
+            Projectile.velocity.X= oldVelocity.X;
             return kill;
         }
 
         public override void SetDefaults()
         {
-            Projectile.width = 18;
+            Projectile.width = 16;
             Projectile.height = 64;
             Projectile.aiStyle = -1;
             Projectile.friendly = true;
